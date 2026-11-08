@@ -1,4 +1,5 @@
 /// <reference types="vitest/config" />
+import legacy from '@vitejs/plugin-legacy';
 import react from '@vitejs/plugin-react';
 import browserslistToEsbuild from 'browserslist-to-esbuild';
 import { defineConfig } from 'vite';
@@ -42,6 +43,17 @@ export default defineConfig({
 			},
 		}),
 		svgr(),
+		legacy({
+			renderLegacyChunks: false,
+			modernPolyfills: true,
+			modernTargets: [
+				'chrome >= 92',
+				'firefox >= 90',
+				'opera >= 78',
+				'edge >= 92',
+				'safari >= 15',
+			],
+		}),
 	],
 	test: {
 		environment: 'jsdom',

@@ -73,10 +73,13 @@
 
 .font-roboto {
 	font-family: Roboto, sans-serif;
+	font-stretch: semi-condensed;
 }
 
-.font-fira-sans {
-	font-family: "Fira Sans", sans-serif;
+.font-roboto-italic {
+	font-family: Roboto, sans-serif;
+	font-stretch: semi-condensed;
+	font-style: italic;
 }
 
 .ilustration {
